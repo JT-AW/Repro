@@ -1,0 +1,32 @@
+experiment_name: paper_002_dino_ssl
+run_name: baseline
+output_root: artifacts
+
+runtime:
+  device: auto
+  seed: 7
+
+data:
+  name: dummy_sequence
+  data_root: data
+  batch_size: 32
+  num_workers: 0
+  sequence_length: 16
+  input_dim: 8
+  train_size: 256
+  val_size: 64
+
+model:
+  name: mlp_sequence
+  hidden_dim: 64
+
+train:
+  epochs: 1
+  lr: 0.001
+  weight_decay: 0.0
+  log_every_steps: 2
+  checkpoint_every_epochs: 1
+
+eval:
+  split: val
+  checkpoint_name: last.pt

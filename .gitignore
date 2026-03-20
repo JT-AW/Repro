@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Tooling caches
+.pytest_cache/
+
+# Experiment artifacts
+artifacts/
+outputs/
+logs/
+checkpoints/
+data/
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
